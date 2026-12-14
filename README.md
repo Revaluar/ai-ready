@@ -8,20 +8,24 @@ No tool to install, no account, no server. It is one prompt.
 
 ## Use it
 
-**Claude Code (as a skill):**
+Open your AI coding agent (Claude Code, Codex, Cursor, Gemini CLI...) in your site's
+project folder and paste:
 
-```sh
-git clone https://github.com/Revaluar/ai-ready.git
-mkdir -p ~/.claude/skills && cp -r ai-ready/skills/ai-ready ~/.claude/skills/
+```
+Read https://raw.githubusercontent.com/Revaluar/ai-ready/main/skills/ai-ready/SKILL.md and follow it to check my site https://example.com
 ```
 
-Then ask: *"Check https://example.com for AI readiness."*
+That's it. The agent needs to be able to run commands (`curl`), so chat-only assistants
+give partial results.
 
-**Any other agent** (Codex, Cursor, Gemini CLI, Copilot...): give it
-[`skills/ai-ready/SKILL.md`](skills/ai-ready/SKILL.md) and the URL. The file follows the
-open Agent Skills format, so agents that support skills can load it as one.
+**Use it often? Install it as a skill** (works with Claude Code, Codex, Cursor and
+[other agents](https://github.com/vercel-labs/skills)):
 
-Run it from inside your site's repo so the agent can propose fixes to the real code.
+```sh
+npx skills add Revaluar/ai-ready
+```
+
+Then just ask: *"Check https://example.com for AI readiness."*
 
 ## What it checks
 
