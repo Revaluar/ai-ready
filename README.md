@@ -47,4 +47,4 @@ that answer questions about you does.
 
 ---
 
-Made by [Revaluar](https://revaluar.ly). MIT licensed.
+Made by [Revaluar](https://revaluar.com). MIT licensed.
